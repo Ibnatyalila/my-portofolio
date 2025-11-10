@@ -1,0 +1,44 @@
+section {
+    scroll-margin-top: 50px;
+}
+
+.profile {
+    background-color: pink;
+    padding: 50px;
+}
+
+.img-profile {
+    width: 30%;
+    border-radius: 50%;
+    border: 10px solid white;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
+#project {
+    background-color: pink;
+}
+
+.custom-music {
+    background-color: pink;
+    color: black;
+}
+
+.custom-writing {
+    background-color: pink;
+    color: black;
+}
+
+.custom-learner {
+    background-color: pink;
+    color: black;
+}
+
+footer {
+    background-color: pink;
+}
+
+    footer a:hover .bi-instagram { color: #E1306C; }
+    footer a:hover .bi-github { color: black; }
+    footer a:hover .bi-linkedin { color: #0077B5; }
+    footer a:hover .bi-whatsapp { color: #25D366; }
